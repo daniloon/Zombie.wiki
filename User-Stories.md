@@ -1,5 +1,11 @@
 These are the user stories for our game:
-
--
--
--
+- As developer I want the player to manage between holding the cake and shooting zombies, so that the game is more intense and entertaining
+- As developer I want implement 2 life bar for the player and the cake, so the player will be more engaged to the game being more difficult.
+- As a player I wanna be able to shoot while holding the cake so I am not left defenseless
+- As a player I wanna different zombies so it will have more variety in the gameplay
+- As a player I wanna comedy weapons so the game will be less dark and have more unique.
+- As a player I wanna to receive weapons and ammo to feel rewarded
+- As a developer I wanna create linear objectives for player to have the feel of completion
+- As a player I wanna play in a open Map to feel that I have freedom to explore and more immersed in the world
+- As a player I wanna have more zombies spawn over time to feel that the game is challenging me
+- As a player I wanna a simple U.I. because I wanna play the game without distractions and start the game quickly
